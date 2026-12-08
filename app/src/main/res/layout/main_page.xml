@@ -63,16 +63,15 @@
 
     <TextView
         android:id="@+id/bannerText1"
-        android:layout_width="152dp"
-        android:layout_height="40dp"
+        android:layout_width="355dp"
+        android:layout_height="37dp"
         android:text="Hello, name"
         android:textSize="24sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.158"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.143" />
+        app:layout_constraintVertical_bias="0.144" />
 
     <Button
         android:id="@+id/orderView"
@@ -94,7 +93,7 @@
         android:layout_width="125dp"
         android:layout_height="48dp"
         android:fontFamily="@font/capriola"
-        android:text="Macaroon"
+        android:text="Macaroonㆍ₱35"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.143"
@@ -107,7 +106,7 @@
         android:layout_width="125dp"
         android:layout_height="48dp"
         android:fontFamily="@font/capriola"
-        android:text="Swiss Roll"
+        android:text="Swiss Rollㆍ₱50"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.884"
@@ -120,7 +119,7 @@
         android:layout_width="125dp"
         android:layout_height="48dp"
         android:fontFamily="@font/capriola"
-        android:text="Ice Cream"
+        android:text="Ice Creamㆍ₱40"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"

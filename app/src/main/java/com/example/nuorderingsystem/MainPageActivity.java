@@ -51,16 +51,16 @@ public class MainPageActivity extends AppCompatActivity {
         orderView.setOnClickListener(view -> {
             final String selectedItem;
             final int total;
-
+//price
             if (macaroon.isChecked()) {
                 selectedItem = "Macaroon";
-                total = 50;
+                total = 35;
             } else if (iceCream.isChecked()) {
                 selectedItem = "Ice Cream";
-                total = 60;
+                total = 40;
             } else if (swissRoll.isChecked()) {
                 selectedItem = "Swiss Roll";
-                total = 70;
+                total = 50;
             } else {
                 selectedItem = null;
                 total = 0;
