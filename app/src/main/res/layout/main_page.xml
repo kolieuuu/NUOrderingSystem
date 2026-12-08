@@ -37,21 +37,6 @@
         app:layout_constraintVertical_bias="0.268"
         app:srcCompat="@drawable/f392c61c289e5bcc298780fc42da2f0c" />
 
-    <CheckBox
-        android:id="@+id/checkMacaroon"
-        android:layout_width="109dp"
-        android:layout_height="33dp"
-        android:fontFamily="@font/capriola"
-        android:gravity="center_vertical"
-        android:minHeight="48dp"
-        android:text="Macaroon"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.135"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/IMGmacaroon"
-        app:layout_constraintVertical_bias="0.024" />
-
     <ImageView
         android:id="@+id/IMGmacaroon"
         android:layout_width="157dp"
@@ -76,43 +61,18 @@
         app:layout_constraintVertical_bias="0.612"
         app:srcCompat="@drawable/_8a667a9c58ed8ca7d9f1da3496931576" />
 
-    <CheckBox
-        android:id="@+id/checkIceCream"
-        android:layout_width="109dp"
-        android:layout_height="33dp"
-        android:fontFamily="@font/capriola"
-        android:gravity="center_vertical"
-        android:minHeight="48dp"
-        android:text="Ice Cream"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.476"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/IMGicecream"
-        app:layout_constraintVertical_bias="0.045" />
-
-    <CheckBox
-        android:id="@+id/checkSwissRoll"
-        android:layout_width="109dp"
-        android:layout_height="33dp"
-        android:fontFamily="@font/capriola"
-        android:gravity="center_vertical"
-        android:minHeight="48dp"
-        android:text="Swiss Roll"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.834"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/IMGswissroll"
-        app:layout_constraintVertical_bias="0.024" />
-
     <TextView
-        android:id="@+id/welcomeText"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:id="@+id/bannerText1"
+        android:layout_width="152dp"
+        android:layout_height="40dp"
         android:text="Hello, name"
-        tools:layout_editor_absoluteX="22dp"
-        tools:layout_editor_absoluteY="97dp" />
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.158"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.143" />
 
     <Button
         android:id="@+id/orderView"
@@ -128,5 +88,43 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.908" />
+
+    <RadioButton
+        android:id="@+id/checkMacaroon"
+        android:layout_width="125dp"
+        android:layout_height="48dp"
+        android:fontFamily="@font/capriola"
+        android:text="Macaroon"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.143"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/IMGmacaroon"
+        app:layout_constraintVertical_bias="0.025" />
+
+    <RadioButton
+        android:id="@+id/checkSwissRoll"
+        android:layout_width="125dp"
+        android:layout_height="48dp"
+        android:fontFamily="@font/capriola"
+        android:text="Swiss Roll"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.884"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/IMGswissroll"
+        app:layout_constraintVertical_bias="0.025" />
+
+    <RadioButton
+        android:id="@+id/checkIceCream"
+        android:layout_width="125dp"
+        android:layout_height="48dp"
+        android:fontFamily="@font/capriola"
+        android:text="Ice Cream"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/IMGicecream"
+        app:layout_constraintVertical_bias="0.06" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
